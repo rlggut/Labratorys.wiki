@@ -31,3 +31,9 @@ After pic was choosed, near choose button will be set 3 image:
 * pic with filter
 
 In addition, there is a field to set edge value for the filter. If it changes (by spin or if 'recalc' button is pressed), the last pic will be recalculated.
+
+## Lab: MaskEdgeFinding (python)
+This is similar to the previous image processing lab. First, a photo is selected and its manual selection of transition boundaries between monotonous areas. And the threshold number is selected most accurately, at which the specified matrix filter is closest to manual processing.
+
+## Lab: TestMaker (pascal/python)
+A program for generating small programming tests. Creates a file with an extension *.doc, already formatted as a small test, with date, class, and variant. Variant number - test generation key.
